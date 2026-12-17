@@ -1,31 +1,35 @@
-# BBQ Voetbal - update 0.2.0
+# BBQ Voetbal Seizoensspel - update 0.3.0
 
-## Wat is nieuw
-- Het echte klassement van 10 deelnemers, puntenverdeling en alle voorspellingen.
-- Momentopname uit de aangeleverde Excel; competitiestanden volgens het bestand bijgewerkt op 14 december 2026. Geen live-update.
-- Bestaande navigatie, vormgeving en PWA-basis behouden. Geen Appwrite- of serverwijziging.
+## Wat verandert?
+- De app controleert of de tien deelnemers via Appwrite TablesDB kunnen worden gelezen.
+- De status staat boven het klassement. Bij fouten blijft de Excel-momentopname beschikbaar.
+- De ranglijst, punten, voorspellingen, navigatie en vormgeving blijven ongewijzigd.
+- Geen database- of serverwijzigingen nodig. Er wordt niets naar Appwrite geschreven.
 
-## Bijwerken
-1. Pak de update-ZIP uit op je computer.
-2. Open GitHub > je repository > **Add file** > **Upload files**.
-3. Upload alle 7 bestanden uit de ZIP, in de hoofdmap. Bestaande bestanden met dezelfde naam worden vervangen.
-4. Kies **Commit changes**. Upload geen sleutels of configuratiebestanden.
-5. Open de website na publicatie en ververs de pagina.
+## Bijwerken in GitHub
+1. Download en pak `bbq-voetbal-update-0.3.0.zip` uit.
+2. Open je repository en kies **Add file > Upload files**.
+3. Upload alle zeven bestanden uit de ZIP naar de hoofdmap. Bestaande bestanden met dezelfde naam vervangen.
+4. Kies **Commit changes**. Upload geen wachtwoorden, API-sleutels of tokens.
+5. Open je website en ververs. Bij een geïnstalleerde PWA: sluit en open opnieuw; indien nodig Safari opnieuw laden.
 
 ## Zelf testen
-- Controleer of Jarno Vis en Mick Weijman elk 350 punten hebben; Dennis van Lijnen Noomen 305.
-- Selecteer **Deelnemers**, kies Richard Kouwenhoven: 342 punten, voorspelde top 5 PSV > Ajax > Feyenoord > AZ > FC Twente.
-- Tik op een naam in het klassement: het juiste profiel moet openen.
-- Test op telefoon en desktop of niets buiten het scherm valt.
-- Controleer dat het nog steeds een momentopname is en niet automatisch bijwerkt.
+1. Op de website moet **Versie 0.3** staan.
+2. Boven het klassement verschijnt na maximaal circa 10 seconden een verbindingsstatus.
+3. Bij succes: **Appwrite verbonden · 10 deelnemers gecontroleerd**.
+4. Bij fout: er verschijnt een reden en de ranking blijft zichtbaar.
+5. Controleer Jarno Vis (350), Richard Kouwenhoven (342), en het profiel met voorspellingen.
+6. Test ook op je geïnstalleerde iPhone-app. Stuur screenshot van status en eventuele foutmelding.
 
-## Getest en niet getest
-- Programmatiche controle: 10 deelnemers, 10 rankingregels, alle subtotaalsommen gelijk aan de totalen.
-- Niet getest: echte browser, GitHub Pages na upload, echte iPhone/Android, PWA-installatie, Appwrite.
+## Teststatus
+- Uit broncode nagegaan: request is alleen GET; geen API-sleutel; foutpad behoudt bestaande rendering.
+- Nog NIET getest op echte Appwrite-server, GitHub Pages of iPhone.
+- Voor/na: in 0.2 is geen Appwrite-status aanwezig; in 0.3 wordt die toegevoegd.
 
 ## Terugdraaien
-- Herstel de vorige GitHub-commit of upload de eerdere 0.1.0-bestanden opnieuw.
+Herstel de vorige GitHub-commit of upload de eerdere 0.2-bestanden opnieuw. De database is niet veranderd.
 
 ## Openstaand
-- Actuele voetbalgegevens, automatische updates, handmatige correcties, Appwrite en afgeschermd beheer.
-- Volledige PWA- en toegankelijkheidstests op echte apparaten.
+- Actuele scores/voorspellingen in Appwrite opslaan en veilig ophalen.
+- Gratis voetbaldata, automatische updates, handmatige correcties, beveiligd beheer.
+- PWA-, toegankelijkheids- en schermbreedtetests op echte toestellen.
