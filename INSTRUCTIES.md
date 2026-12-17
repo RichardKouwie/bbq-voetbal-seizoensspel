@@ -1,27 +1,31 @@
-# BBQ Voetbal 0.1.0 - instructies
+# BBQ Voetbal - update 0.2.0
+
+## Wat is nieuw
+- Het echte klassement van 10 deelnemers, puntenverdeling en alle voorspellingen.
+- Momentopname uit de aangeleverde Excel; competitiestanden volgens het bestand bijgewerkt op 14 december 2026. Geen live-update.
+- Bestaande navigatie, vormgeving en PWA-basis behouden. Geen Appwrite- of serverwijziging.
 
 ## Bijwerken
-1. Pak `bbq-voetbal-update-0.1.0.zip` uit op je computer.
-2. Open je GitHub-repository, selecteer **Add file** > **Upload files**.
-3. Sleep de bestanden uit de uitgepakte map (niet de ZIP zelf) naar GitHub.
-4. Selecteer **Commit changes**. Je bestaande README.md blijft staan.
-5. Wacht tot GitHub Pages de website publiceert en open de website op je telefoon of computer.
+1. Pak de update-ZIP uit op je computer.
+2. Open GitHub > je repository > **Add file** > **Upload files**.
+3. Upload alle 7 bestanden uit de ZIP, in de hoofdmap. Bestaande bestanden met dezelfde naam worden vervangen.
+4. Kies **Commit changes**. Upload geen sleutels of configuratiebestanden.
+5. Open de website na publicatie en ververs de pagina.
 
-## Testen
-- Controleer de drie tabbladen en of er geen horizontaal scrollen is.
-- Open de site op een telefoon en kijk of de tekst leesbaar is.
-- Controleer in de browser of de optie 'Toevoegen aan beginscherm' beschikbaar is.
-- De eerste versie bevat bewust nog geen echte ranglijst of deelnemergegevens.
+## Zelf testen
+- Controleer of Jarno Vis en Mick Weijman elk 350 punten hebben; Dennis van Lijnen Noomen 305.
+- Selecteer **Deelnemers**, kies Richard Kouwenhoven: 342 punten, voorspelde top 5 PSV > Ajax > Feyenoord > AZ > FC Twente.
+- Tik op een naam in het klassement: het juiste profiel moet openen.
+- Test op telefoon en desktop of niets buiten het scherm valt.
+- Controleer dat het nog steeds een momentopname is en niet automatisch bijwerkt.
 
-## Getest / niet getest
-- Bestanden programmatisch aangemaakt en basisinhoud gecontroleerd.
-- Niet getest: echte browser, echte telefoon, GitHub Pages, installatie als PWA, Appwrite.
-- Er zijn geen server- of databasewijzigingen nodig.
+## Getest en niet getest
+- Programmatiche controle: 10 deelnemers, 10 rankingregels, alle subtotaalsommen gelijk aan de totalen.
+- Niet getest: echte browser, GitHub Pages na upload, echte iPhone/Android, PWA-installatie, Appwrite.
 
 ## Terugdraaien
-Verwijder de toegevoegde bestanden via GitHub of gebruik de vorige commit. README.md blijft behouden.
+- Herstel de vorige GitHub-commit of upload de eerdere 0.1.0-bestanden opnieuw.
 
 ## Openstaand
-- Originele Excel opnieuw ontvangen en de werkelijke deelnemers/voorspellingen importeren.
-- PWA-installatie op echte toestellen controleren, inclusief iOS.
-- Appwrite, beheerdersrechten, gratis voetbalbronnen en puntentelling.
+- Actuele voetbalgegevens, automatische updates, handmatige correcties, Appwrite en afgeschermd beheer.
+- Volledige PWA- en toegankelijkheidstests op echte apparaten.

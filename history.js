@@ -1,1 +1,1 @@
-const VERSION_HISTORY=[{version:'0.1.0',date:'2026-12-17',nl:'Eerste PWA-basis met navigatie en lege toestanden.'}];
+const VERSION_HISTORY=[{version:'0.2.0',date:'2026-12-17',nl:'Klassement, punten en voorspellingen uit Excel.'},{version:'0.1.0',date:'2026-12-17',nl:'Eerste PWA-basis met navigatie en lege toestanden.'}];
